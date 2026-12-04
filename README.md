@@ -9,8 +9,7 @@
 <p align="center">
   <a href="#featured-project"><strong>Featured Project</strong></a> &nbsp;·&nbsp;
   <a href="#technical-toolkit"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
-  <a href="#activities"><strong>Activities</strong></a> &nbsp;·&nbsp;
-  <a href="#connect"><strong>Connect</strong></a>
+  <a href="#activities"><strong>Activities</strong></a>
 </p>
 
 I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science and Technology student at **Kasetsart University, Sriracha Campus**. I’m interested in modern web architecture, AI agents, and large language models.
@@ -33,21 +32,29 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Technical Toolkit
 
-| Area | Languages and tools |
-| :--- | :--- |
-| Languages | JavaScript, Python, C, HTML, CSS |
-| Web development | React, Vite, Tailwind CSS, FastAPI, Node.js |
-| AI tooling | Ollama, Gemma |
-| Development tools | Git, Docker, PowerShell, VS Code |
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=js,py,c,html,css&amp;theme=dark" height="42" alt="JavaScript, Python, C, HTML, and CSS">
+
+**Web development**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,fastapi,nodejs&amp;theme=dark" height="42" alt="React, Vite, Tailwind CSS, FastAPI, and Node.js">
+
+**AI tooling**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@2.13.0/dark/ollama.png">
+  <img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/ollama.png" width="42" height="42" alt="Ollama">
+</picture>
+&nbsp;
+<img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemma-color.svg" width="42" height="42" alt="Gemma">
+
+**Development tools**
+
+<img src="https://skillicons.dev/icons?i=git,docker,powershell,vscode&amp;theme=dark" height="42" alt="Git, Docker, PowerShell, and Visual Studio Code">
 
 ## Activities
 
 ![Four activity photos showing Competitive Programming, Industrial Automation Lab, Tech Community, and Data Visualization](./assets/activity-gallery.jpg)
 
-[Competitive Programming](./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87.jpg) · [Industrial Automation Lab](./TLC.jpg) · [Tech Community](./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1.jpg) · [Data Visualization](./powerbi.jpg)
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-b4649a427/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp/)
-
-<sub>University logo from the <a href="https://www.ku.ac.th/th/kulogo?category=63">Kasetsart University identity resources</a>.</sub>
+<!-- University logo source: https://www.ku.ac.th/th/kulogo?category=63 -->
