@@ -1,77 +1,41 @@
-<div align="center">
+# Thanapol Khampimpit
 
-#  ✨ Thanapol Khampimpit (Pun) ✨ 
-**Digital Science & Technology @ KU Sriracha**
-# Frontend Developer
+**Frontend Developer · Digital Science and Technology Student**
 
+Kasetsart University, Sriracha Campus · Based in Bangkok, Thailand
 
----
-<img src="https://capsule-render.vercel.app/api?type=cylinder&height=100&color=gradient&text=THANAPOL%20KPP.&section=header&reversal=false&fontSize=50&textBg=false" width="100%"/>
-</div>
+[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-578159356/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp)
 
-### 🌸 About Me
-* 🌍 Based in **Bangkok, Thailand**
-* 🎓 Studying at **Kasetsart University, Sriracha Campus**
-* 🧪 Majoring in **Digital Science and Technology**
-* 💡 Interested in **AI Agents, LLMs, and Modern Web Architectures**
+I’m interested in modern web architecture, AI agents, and large language models. My projects bring these interests together in web applications with AI features.
 
----
+## Featured Project
 
-### 🏆 Milestone & Achievements
-#### 🌟 Featured: Team Leader @ KU AI Pioneers
-> **Project: APM (AI Assistant for Personal Motivation)**
-> * AI lifestyle companion for Gen Z mental wellness with 3 personality modes.
-> * 🛠 **Stack:** `FastAPI` • `React (Vite)` • `Docker` • `Ollama`
+### APM · AI Assistant for Personal Motivation
 
-#### 🥈 1st Runner-up @ Competitive Programming 2025
-> * Mastered algorithm design & problem solving using **C** and **Python**.
+**Team Lead · KU AI Pioneers**
 
----
+An AI lifestyle companion designed to support Gen Z mental wellness. The app offers three assistant personalities so users can choose the interaction style that suits them.
 
-### 📸 Moments & Activities
-<div align="center">
+**Stack** · React (Vite), FastAPI, Docker, Ollama
+
+## Achievement
+
+**First Runner-up · Competitive Programming 2025**
+
+Applied algorithm design and problem-solving skills using C and Python.
+
+## Technical Toolkit
+
+| Area | Languages and tools |
+| :--- | :--- |
+| Languages | JavaScript, Python, C, HTML, CSS |
+| Web development | React, Vite, Tailwind CSS, FastAPI, Node.js |
+| AI tooling | Ollama, Gemma |
+| Development tools | Git, Docker, PowerShell, VS Code |
+
+## Activities
 
 | | |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Thanapolkpp/Thanapolkpp/main/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87.jpg" width="300" /> <br> **🥈 Competitive Programming** | <img src="https://raw.githubusercontent.com/Thanapolkpp/Thanapolkpp/main/TLC.jpg" width="300" /> <br> **⚙️ Industrial Automation Lab** |
-| <img src="https://raw.githubusercontent.com/Thanapolkpp/Thanapolkpp/main/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1.jpg" width="300" /> <br> **👥 Tech Community** | <img src="https://raw.githubusercontent.com/Thanapolkpp/Thanapolkpp/main/powerbi.jpg" width="300" /> <br> **📊 Data Visualization** |
-
-</div>
-
----
-
-### 🛠 My Secret Sauce (Tech Stack)
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **💻 Coding** | <img src="https://skillicons.dev/icons?i=py,js,c,html,css" /> |
-| **⚡ Frameworks** | <img src="https://skillicons.dev/icons?i=react,fastapi,nodejs,tailwind" /> |
-| **🧠 Intelligence** | <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/Gemma-000000?style=for-the-badge&logo=google&logoColor=white" /> |
-| **🐳 Ops & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,vscode,ps" /> |
----
-
-### 📈 Stats & Contributions
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Thanapolkpp&show_icons=true&theme=tokyonight&hide_border=true&title_color=0891b2&icon_color=0891b2" height="150" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Thanapolkpp&layout=compact&theme=tokyonight&hide_border=true&title_color=0891b2" height="150" />
-</div>
-
----
-
-### 🔗 Let's be friends!
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thanapolkpp)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thanapol-khampimpit-578159356/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](http://www.instagram.com/punz_tnp)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@punzkpp8430)
-
-</div>
-
-<br>
-
-<div align="center">
-  <i>"Turning ideas into code, one commit at a time."</i> 🤍
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=100&section=footer" width="100%"/>
+| <img src="./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87.jpg" alt="Competitive Programming event" width="280"><br>**Competitive Programming** | <img src="./TLC.jpg" alt="Industrial Automation Lab visit" width="280"><br>**Industrial Automation Lab** |
+| <img src="./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1.jpg" alt="Technology community event" width="280"><br>**Tech Community** | <img src="./powerbi.jpg" alt="Data visualization activity" width="280"><br>**Data Visualization** |
