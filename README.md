@@ -1,12 +1,13 @@
-# Thanapol Khampimpit
+![Thanapol Khampimpit, Frontend Developer and Digital Science and Technology student at Kasetsart University, Sriracha Campus](./assets/profile-hero.png)
 
-**Frontend Developer · Digital Science and Technology Student**
+<p align="center">
+  <a href="#featured-project"><strong>Featured Project</strong></a> &nbsp;·&nbsp;
+  <a href="#technical-toolkit"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
+  <a href="#activities"><strong>Activities</strong></a> &nbsp;·&nbsp;
+  <a href="#connect"><strong>Connect</strong></a>
+</p>
 
-Kasetsart University, Sriracha Campus · Based in Bangkok, Thailand
-
-[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-578159356/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp)
-
-I’m interested in modern web architecture, AI agents, and large language models. My projects bring these interests together in web applications with AI features.
+I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science and Technology student at **Kasetsart University, Sriracha Campus**. I’m interested in modern web architecture, AI agents, and large language models.
 
 ## Featured Project
 
@@ -16,7 +17,7 @@ I’m interested in modern web architecture, AI agents, and large language model
 
 An AI lifestyle companion designed to support Gen Z mental wellness. The app offers three assistant personalities so users can choose the interaction style that suits them.
 
-**Stack** · React (Vite), FastAPI, Docker, Ollama
+**Stack** · React (Vite) · FastAPI · Docker · Ollama
 
 ## Achievement
 
@@ -35,7 +36,12 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Activities
 
-| | |
-| :---: | :---: |
-| <img src="./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87.jpg" alt="Competitive Programming event" width="280"><br>**Competitive Programming** | <img src="./TLC.jpg" alt="Industrial Automation Lab visit" width="280"><br>**Industrial Automation Lab** |
-| <img src="./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1.jpg" alt="Technology community event" width="280"><br>**Tech Community** | <img src="./powerbi.jpg" alt="Data visualization activity" width="280"><br>**Data Visualization** |
+![Four activity photos showing Competitive Programming, Industrial Automation Lab, Tech Community, and Data Visualization](./assets/activity-gallery.jpg)
+
+[Competitive Programming](./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87.jpg) · [Industrial Automation Lab](./TLC.jpg) · [Tech Community](./%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%A1.jpg) · [Data Visualization](./powerbi.jpg)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-578159356/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp)
+
+<sub>University logo from the <a href="https://www.ku.ac.th/th/kulogo?category=63">Kasetsart University identity resources</a>.</sub>
