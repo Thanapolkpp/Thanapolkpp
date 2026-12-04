@@ -1,6 +1,12 @@
 ![Thanapol Khampimpit, Frontend Developer and Digital Science and Technology student at Kasetsart University, Sriracha Campus](./assets/profile-hero.png)
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/thanapol-khampimpit-b4649a427/"><img src="./assets/linkedin.png" alt="Thanapol on LinkedIn" width="38" height="38"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/punz_tnp/"><img src="./assets/instagram.png" alt="@punz_tnp on Instagram" width="38" height="38"></a>
+</p>
+
+<p align="center">
   <a href="#featured-project"><strong>Featured Project</strong></a> &nbsp;·&nbsp;
   <a href="#technical-toolkit"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
   <a href="#activities"><strong>Activities</strong></a> &nbsp;·&nbsp;
@@ -42,6 +48,6 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-578159356/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp)
+[LinkedIn](https://www.linkedin.com/in/thanapol-khampimpit-b4649a427/) · [GitHub](https://github.com/Thanapolkpp) · [YouTube](https://www.youtube.com/@punzkpp8430) · [Instagram](https://www.instagram.com/punz_tnp/)
 
 <sub>University logo from the <a href="https://www.ku.ac.th/th/kulogo?category=63">Kasetsart University identity resources</a>.</sub>
