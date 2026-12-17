@@ -34,24 +34,31 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,py,c,html,css&amp;theme=dark" height="42" alt="JavaScript, Python, C, HTML, and CSS">
+<img src="./assets/toolkit/languages.png" height="42" alt="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS" title="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS">
 
-**Web development**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,fastapi,nodejs&amp;theme=dark" height="42" alt="React, Vite, Tailwind CSS, FastAPI, and Node.js">
+<img src="./assets/toolkit/frontend.png" height="42" alt="React, Vue.js, Vite, Tailwind CSS, Three.js" title="React, Vue.js, Vite, Tailwind CSS, Three.js">
 
-**AI tooling**
+**Mobile**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@2.13.0/dark/ollama.png">
-  <img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/ollama.png" width="42" height="42" alt="Ollama">
-</picture>
-&nbsp;
-<img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemma-color.svg" width="42" height="42" alt="Gemma">
+<img src="./assets/toolkit/mobile.png" height="42" alt="React Native, Expo" title="React Native, Expo">
+
+**Backend**
+
+<img src="./assets/toolkit/backend.png" height="42" alt="Node.js, Express, FastAPI, Flask, .NET" title="Node.js, Express, FastAPI, Flask, .NET">
+
+**Databases & storage**
+
+<img src="./assets/toolkit/databases.png" height="42" alt="MySQL, SQLite, Supabase" title="MySQL, SQLite, Supabase">
+
+**AI & machine learning**
+
+<img src="./assets/toolkit/ai.png" height="42" alt="Ollama, Gemma, PyTorch, OpenCV, scikit-learn" title="Ollama, Gemma, PyTorch, OpenCV, scikit-learn">
 
 **Development tools**
 
-<img src="https://skillicons.dev/icons?i=git,docker,powershell,vscode&amp;theme=dark" height="42" alt="Git, Docker, PowerShell, and Visual Studio Code">
+<img src="./assets/toolkit/development.png" height="42" alt="Git, GitHub, Docker, PowerShell, Visual Studio Code" title="Git, GitHub, Docker, PowerShell, Visual Studio Code">
 
 ## Activities
 

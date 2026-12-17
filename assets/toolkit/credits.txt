@@ -1,0 +1,4 @@
+Skill Icons https://github.com/tandpfun/skill-icons (MIT)
+Expo https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg
+Ollama https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/ollama.svg
+Gemma https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemma-color.svg
