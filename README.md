@@ -32,33 +32,44 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Technical Toolkit
 
-**Languages**
-
-<img src="./assets/toolkit/languages.png" height="42" alt="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS" title="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS">
-
-**Frontend**
-
-<img src="./assets/toolkit/frontend.png" height="42" alt="React, Vue.js, Vite, Tailwind CSS, Three.js" title="React, Vue.js, Vite, Tailwind CSS, Three.js">
-
-**Mobile**
-
-<img src="./assets/toolkit/mobile.png" height="42" alt="React Native, Expo" title="React Native, Expo">
-
-**Backend**
-
-<img src="./assets/toolkit/backend.png" height="42" alt="Node.js, Express, FastAPI, Flask, .NET" title="Node.js, Express, FastAPI, Flask, .NET">
-
-**Databases & storage**
-
-<img src="./assets/toolkit/databases.png" height="42" alt="MySQL, SQLite, Supabase" title="MySQL, SQLite, Supabase">
-
-**AI & machine learning**
-
-<img src="./assets/toolkit/ai.png" height="42" alt="Ollama, Gemma, PyTorch, OpenCV, scikit-learn" title="Ollama, Gemma, PyTorch, OpenCV, scikit-learn">
-
-**Development tools**
-
-<img src="./assets/toolkit/development.png" height="42" alt="Git, GitHub, Docker, PowerShell, Visual Studio Code" title="Git, GitHub, Docker, PowerShell, Visual Studio Code">
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Languages</strong><br><br>
+      <img src="./assets/toolkit/languages.png" width="392" alt="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS" title="JavaScript, TypeScript, Python, C, C#, PHP, HTML, CSS">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>AI &amp; machine learning</strong><br><br>
+      <img src="./assets/toolkit/ai.png" width="242" alt="Ollama, Gemma, PyTorch, OpenCV, scikit-learn" title="Ollama, Gemma, PyTorch, OpenCV, scikit-learn">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Frontend</strong><br><br>
+      <img src="./assets/toolkit/frontend.png" width="242" alt="React, Vue.js, Vite, Tailwind CSS, Three.js" title="React, Vue.js, Vite, Tailwind CSS, Three.js">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Backend</strong><br><br>
+      <img src="./assets/toolkit/backend.png" width="242" alt="Node.js, Express, FastAPI, Flask, .NET" title="Node.js, Express, FastAPI, Flask, .NET">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Mobile</strong><br><br>
+      <img src="./assets/toolkit/mobile.png" width="92" alt="React Native, Expo" title="React Native, Expo">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Databases &amp; storage</strong><br><br>
+      <img src="./assets/toolkit/databases.png" width="142" alt="MySQL, SQLite, Supabase" title="MySQL, SQLite, Supabase">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <strong>Development tools</strong><br><br>
+      <img src="./assets/toolkit/development.png" width="242" alt="Git, GitHub, Docker, PowerShell, Visual Studio Code" title="Git, GitHub, Docker, PowerShell, Visual Studio Code">
+    </td>
+  </tr>
+</table>
 
 ## Activities
 
