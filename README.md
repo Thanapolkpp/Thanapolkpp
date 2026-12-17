@@ -6,11 +6,6 @@
   <a href="https://www.instagram.com/punz_tnp/"><img src="./assets/instagram.png" alt="@punz_tnp on Instagram" width="38" height="38"></a>
 </p>
 
-<p align="center">
-  <a href="#featured-project"><strong>Featured Project</strong></a> &nbsp;·&nbsp;
-  <a href="#technical-toolkit"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
-  <a href="#activities"><strong>Activities</strong></a>
-</p>
 
 I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science and Technology student at **Kasetsart University, Sriracha Campus**. I’m interested in modern web architecture, AI agents, and large language models.
 
