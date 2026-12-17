@@ -62,31 +62,19 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Activities
 
-### Matchanu · Water quality monitoring
+### Projects & internship
 
-At the 23rd National Conference at Kasetsart University, Kamphaeng Saen Campus, our team presented Matchanu’s water quality sensing pod and plans for underwater exploration and sonar-based fish counting.
+![Matchanu award and presentation, Casmatt internship, NSC physical therapy project and RunTown first-place award](./assets/project-gallery.jpg)
 
-<table>
-  <tr>
-    <td width="46%" align="center"><img src="./assets/activities/matchanu-award.png" width="100%" alt="Holding the Matchanu trophy and certificate at the conference"></td>
-    <td width="54%" align="center"><img src="./assets/activities/matchanu-presentation.png" width="100%" alt="Our team presenting the Matchanu development roadmap"></td>
-  </tr>
-</table>
+<details>
+<summary>Project details &amp; full-size photos</summary>
 
-### Internship & student projects
+- **Matchanu** · At the 23rd National Conference at Kasetsart University, Kamphaeng Saen Campus, our team presented a water quality sensing pod and plans for underwater exploration and sonar-based fish counting. [Award](./assets/activities/matchanu-award.png) · [Presentation](./assets/activities/matchanu-presentation.png)
+- **Casmatt** · I completed my internship and received my certificate on June 23, 2026. [Certificate ceremony](./assets/activities/casmatt-internship.png)
+- **NSC** · Our team presented the Intelligent Physical Therapy Support System at the 28th National Software Contest. [Project booth](./assets/activities/nsc-physical-therapy.png)
+- **RunTown** · Our running app won first place for Best Project Innovation at Developer Student Camp. [Award](./assets/activities/runtown.png)
 
-<table>
-  <tr>
-    <td width="47%" align="center"><img src="./assets/activities/casmatt-internship.png" width="100%" alt="Receiving my internship certificate at the Casmatt ceremony"></td>
-    <td width="29%" align="center"><img src="./assets/activities/nsc-physical-therapy.png" width="100%" alt="Our team at the NSC physical therapy project booth"></td>
-    <td width="24%" align="center"><img src="./assets/activities/runtown.png" width="100%" alt="Holding the first-place award for RunTown"></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Casmatt · Internship</strong><br>Completed my internship and received my certificate on June 23, 2026.</td>
-    <td valign="top"><strong>NSC · Physical therapy</strong><br>Presented our Intelligent Physical Therapy Support System at the 28th National Software Contest.</td>
-    <td valign="top"><strong>RunTown · Running app</strong><br>Won first place for Best Project Innovation at Developer Student Camp.</td>
-  </tr>
-</table>
+</details>
 
 ### More activities
 
