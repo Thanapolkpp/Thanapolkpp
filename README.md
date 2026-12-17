@@ -64,7 +64,13 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ### Projects & internship
 
-<img src="./assets/projects-captioned.png" width="100%" alt="Matchanu conference award and presentation, Casmatt internship, NSC physical therapy system and RunTown first-place award">
+<p align="center">
+  <a href="./assets/cards/matchanu-award.png"><img src="./assets/cards/matchanu-award.png" width="45%" alt="Matchanu · Received an award at Kasetsart University’s 23rd National Conference."></a> <a href="./assets/cards/matchanu-presentation.png"><img src="./assets/cards/matchanu-presentation.png" width="53%" alt="Matchanu · Team Presentation · Presented our water quality sensor and plans for underwater exploration."></a>
+</p>
+
+<p align="center">
+  <a href="./assets/cards/casmatt-internship.png"><img src="./assets/cards/casmatt-internship.png" width="46%" alt="Casmatt Internship · Received my internship certificate on June 23, 2026."></a> <a href="./assets/cards/nsc-physical-therapy.png"><img src="./assets/cards/nsc-physical-therapy.png" width="28%" alt="NSC · Physical Therapy · Our team presented a physical therapy support system at the 28th National Software Contest."></a> <a href="./assets/cards/runtown.png"><img src="./assets/cards/runtown.png" width="23%" alt="RunTown · Our running app won first place."></a>
+</p>
 
 <details>
 <summary>Project details &amp; full-size photos</summary>
@@ -78,6 +84,12 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ### More activities
 
-<img src="./assets/activities-captioned.png" width="100%" alt="Second place in Competitive Programming 2025, industrial automation lab, student workshop and Power BI data visualization">
+<p align="center">
+  <a href="./assets/cards/competitive-programming.png"><img src="./assets/cards/competitive-programming.png" width="56%" alt="Competitive Programming 2025 · Placed second solving problems in C and Python."></a> <a href="./assets/cards/automation-lab.png"><img src="./assets/cards/automation-lab.png" width="42%" alt="Industrial Automation Lab · Learned the basics of programmable logic controllers."></a>
+</p>
+
+<p align="center">
+  <a href="./assets/cards/tech-community.png"><img src="./assets/cards/tech-community.png" width="42%" alt="Tech Community · Joined a hands-on workshop with fellow students."></a> <a href="./assets/cards/data-visualization.png"><img src="./assets/cards/data-visualization.png" width="56%" alt="Data Visualization · Explored charts and dashboards in Power BI."></a>
+</p>
 
 <!-- University logo source: https://www.ku.ac.th/th/kulogo?category=63 -->
