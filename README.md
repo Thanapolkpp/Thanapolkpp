@@ -64,7 +64,10 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ### Projects & internship
 
-![Matchanu award and presentation, Casmatt internship, NSC physical therapy project and RunTown first-place award](./assets/project-gallery.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-minimal-dark.png">
+  <img src="./assets/projects-minimal.png" width="100%" alt="">
+</picture>
 
 <details>
 <summary>Project details &amp; full-size photos</summary>
@@ -78,6 +81,9 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ### More activities
 
-![Four activity photos showing Competitive Programming, Industrial Automation Lab, Tech Community, and Data Visualization](./assets/activity-gallery.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activities-minimal-dark.png">
+  <img src="./assets/activities-minimal.png" width="100%" alt="">
+</picture>
 
 <!-- University logo source: https://www.ku.ac.th/th/kulogo?category=63 -->
