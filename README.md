@@ -18,6 +18,10 @@ I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science an
 - 🥇 **First Place · Pitching Competition, Developer Student Camp 2026**<br>
   Pitched **RunTown**, a running app, at Kasetsart University, Sriracha Campus, Thailand.
 
+- 🥇 **First Place · 5th Kasetsart University Kamphaeng Saen Innovation Contest 2026**<br>
+  Science & Technology · Undergraduate Level<br>
+  Our team won with [**MATCHANU**](https://www.linkedin.com/feed/update/urn:li:activity:7534473814307524608/), an underwater remotely operated vehicle and water quality monitoring system for aquaculture. I designed the interface to help farmers interpret water quality data.
+
 - 🥉 **Third Prize · JUMP THAILAND Hackathon 2026 (Central Regional Bootcamp)**<br>
   Project · **Duriya**<br>
   Organized by AIS Academy at Chulalongkorn University, Bangkok.
