@@ -62,6 +62,34 @@ Applied algorithm design and problem-solving skills using C and Python.
 
 ## Activities
 
+### Matchanu · Water quality monitoring
+
+At the 23rd National Conference at Kasetsart University, Kamphaeng Saen Campus, our team presented Matchanu’s water quality sensing pod and plans for underwater exploration and sonar-based fish counting.
+
+<table>
+  <tr>
+    <td width="46%" align="center"><img src="./assets/activities/matchanu-award.png" width="100%" alt="Holding the Matchanu trophy and certificate at the conference"></td>
+    <td width="54%" align="center"><img src="./assets/activities/matchanu-presentation.png" width="100%" alt="Our team presenting the Matchanu development roadmap"></td>
+  </tr>
+</table>
+
+### Internship & student projects
+
+<table>
+  <tr>
+    <td width="47%" align="center"><img src="./assets/activities/casmatt-internship.png" width="100%" alt="Receiving my internship certificate at the Casmatt ceremony"></td>
+    <td width="29%" align="center"><img src="./assets/activities/nsc-physical-therapy.png" width="100%" alt="Our team at the NSC physical therapy project booth"></td>
+    <td width="24%" align="center"><img src="./assets/activities/runtown.png" width="100%" alt="Holding the first-place award for RunTown"></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Casmatt · Internship</strong><br>Completed my internship and received my certificate on June 23, 2026.</td>
+    <td valign="top"><strong>NSC · Physical therapy</strong><br>Presented our Intelligent Physical Therapy Support System at the 28th National Software Contest.</td>
+    <td valign="top"><strong>RunTown · Running app</strong><br>Won first place for Best Project Innovation at Developer Student Camp.</td>
+  </tr>
+</table>
+
+### More activities
+
 ![Four activity photos showing Competitive Programming, Industrial Automation Lab, Tech Community, and Data Visualization](./assets/activity-gallery.jpg)
 
 <!-- University logo source: https://www.ku.ac.th/th/kulogo?category=63 -->
