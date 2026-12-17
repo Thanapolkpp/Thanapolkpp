@@ -11,14 +11,14 @@ I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science an
 
 ## Achievements
 
-- **First Runner-Up · University-Level Competitive Programming Competition 2025**<br>
+- 🥈 **First Runner-Up · University-Level Competitive Programming Competition 2025**<br>
   Ubon Ratchathani Rajabhat University, Ubon Ratchathani<br>
   Solved algorithmic problems using C and Python.
 
-- **First Place · Pitching Competition, Developer Student Camp 2026**<br>
+- 🥇 **First Place · Pitching Competition, Developer Student Camp 2026**<br>
   Pitched **RunTown**, a running app, at Kasetsart University, Sriracha Campus, Thailand.
 
-- **Third Prize · JUMP THAILAND Hackathon 2026 (Central Regional Bootcamp)**<br>
+- 🥉 **Third Prize · JUMP THAILAND Hackathon 2026 (Central Regional Bootcamp)**<br>
   Project · **Duriya**<br>
   Organized by AIS Academy at Chulalongkorn University, Bangkok.
 
