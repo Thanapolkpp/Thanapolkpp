@@ -9,43 +9,6 @@
 
 I’m **Thanapol Khampimpit (Pun)**, a frontend developer and Digital Science and Technology student at **Kasetsart University, Sriracha Campus**. I’m interested in modern web architecture, AI agents, and large language models.
 
-## Featured Projects
-
-### StepAble · AI-Powered Pedestrian Navigation
-
-I led the development of a navigation system that uses computer vision and machine learning to identify walkable paths, detect obstacles, and assess route safety for pedestrians.
-
-**Role** · Project Lead<br>
-**Stack** · React Native · FastAPI · U-Net 3+ · YOLOv26 · Depth Anything V2 · Random Forest
-
-### Submarine · Intelligent Submarine System
-
-I mapped how the submarine system works, prototyped the user experience in Figma, and built a responsive web interface in React.
-
-**Role** · Front-End Developer<br>
-**Stack** · React.js · Figma · Miro
-
-### Intelligent Physical Therapy Assistant
-
-I developed the front end and AI features for a rehabilitation assistant that analyzes posture and movement to give people real-time feedback as they perform physical therapy exercises.
-
-**Role** · Front-End & AI Developer<br>
-**Stack** · React · MediaPipe · YOLOv26 · Python
-
-### Duriya · AI-Powered Thai Music Learning
-
-I built an interactive platform to make Thai music education more accessible. It uses AI to detect when each note begins so learners can check their timing.
-
-**Role** · Front-End & AI Developer<br>
-**Stack** · React · Figma · AI Onset Detection
-
-### APM · AI Assistant for Personal Motivation
-
-An AI lifestyle companion designed to support Gen Z mental wellness. The app offers three assistant personalities so users can choose the interaction style that suits them.
-
-**Role** · Team Lead · KU AI Pioneers<br>
-**Stack** · React (Vite) · FastAPI · Docker · Ollama
-
 ## Achievements
 
 - **First Runner-Up · University-Level Competitive Programming Competition 2025**<br>
