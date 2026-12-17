@@ -1,4 +1,4 @@
-![Thanapol Khampimpit, Frontend Developer and Digital Science and Technology student at Kasetsart University, Sriracha Campus](./assets/profile-hero.png)
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thanapol-khampimpit-b4649a427/"><img src="./assets/linkedin.png" alt="Thanapol on LinkedIn" width="38" height="38"></a>
